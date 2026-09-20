@@ -8,7 +8,7 @@
 
         // LODOS — ana katman.  Isletim sistemi Turkce Q olmali.
         base_layer {
-            bindings = 
+            bindings = <
 &kp ESC   &kp N1 &kp N2 &kp N3 &kp N4 &kp N5                  &kp N6 &kp N7 &kp N8 &kp N9   &kp N0          &kp BSPC
 &kp TAB   &kp W  &kp L  &kp M  &kp D  &kp B                   &kp P  &kp F  &kp U  &kp O    &kp J           &kp COMMA
 &kp LSHFT &kp R  &kp N  &kp T  &kp S  &kp C                   &kp Y  &kp H  &kp E  &kp A    &kp SQT         &kp RSHFT
@@ -19,7 +19,7 @@
 
         // LOWER — gezinme
         lower_layer {
-            bindings = 
+            bindings = <
 &trans &kp F1 &kp F2 &kp F3 &kp F4 &kp F5                   &kp F6   &kp F7    &kp F8    &kp F9    &kp F10 &kp F11
 &trans &trans &trans &trans &trans &trans                   &kp HOME &kp PG_DN &kp PG_UP &kp END   &trans  &kp F12
 &trans &trans &trans &trans &trans &trans                   &kp LEFT &kp DOWN  &kp UP    &kp RIGHT &trans  &trans
@@ -30,7 +30,7 @@
 
         // UPPER — semboller (Turkce Q tus kodlariyla)
         upper_layer {
-            bindings = 
+            bindings = <
 &trans &trans     &trans     &trans        &trans          &trans                          &trans    &trans    &trans    &trans        &trans        &trans
 &trans &kp LS(N1) &kp LS(N2) &kp LS(N3)    &kp LS(N4)      &kp LS(N5)                      &kp LS(N6) &kp LS(N7) &kp LS(N8) &kp LS(N9)  &kp LS(N0)    &trans
 &trans &kp RA(N7) &kp RA(N0) &kp RA(N8)    &kp RA(N9)      &kp RA(MINUS)                   &kp RA(Q) &kp RA(E) &kp RA(T) &kp RA(EQUAL) &kp LS(MINUS) &trans
@@ -41,7 +41,7 @@
 
         // ALTGR — Turkce ek karakterler
         altgr_layer {
-            bindings = 
+            bindings = <
 &trans &trans &trans &trans &kp RA(T) &trans                  &trans    &trans &kp RA(E) &trans &trans     &trans
 &trans &trans &trans &trans &trans    &trans                  &trans    &trans &trans    &trans &trans     &trans
 &trans &trans &trans &trans &trans    &kp DOT                 &trans    &trans &trans    &trans &trans     &trans
